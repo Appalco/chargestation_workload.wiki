@@ -12,7 +12,7 @@
 
 <a href="url"><img src="https://github.com/Appalco/chargestation_workload/blob/master/plot/2023/Occupied%20chargers%20last%2048hrs.png" align="left" height="400" width="400" ></a>
 
-<a href="url"><img src="https://github.com/Appalco/chargestation_workload/blob/master/plot/2023/Charge%20Sessions%20per%20Day.png" align="left" height="400" width="400" ></a>
+<a href="url"><img src="https://github.com/Appalco/chargestation_workload/blob/master/plot/2023/Charge%20Sessions%20per%20day.png" align="left" height="400" width="400" ></a>
 
 
 <a href="url"><img src="https://github.com/Appalco/chargestation_workload/blob/master/plot/2023/Charge%20net%20useage%20workload%20%5B%25%5D.png" align="left" height="400" width="400" ></a>
